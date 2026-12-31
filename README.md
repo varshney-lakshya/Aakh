@@ -2,7 +2,7 @@
 
 [![Nightly Refresh](https://github.com/varshney-lakshya/Aakh/actions/workflows/nightly-refresh.yml/badge.svg)](https://github.com/varshney-lakshya/Aakh/actions/workflows/nightly-refresh.yml)
 [![Live Dashboard](https://img.shields.io/badge/Live_Dashboard-GitHub_Pages-2ea44f?logo=githubpages&logoColor=white)](https://aakh.vercel.app)
-[![Android APK](https://img.shields.io/badge/Android-Aakh.apk-3DDC84?logo=android&logoColor=white)](https://aakh.vercel.appdownloads/Aakh.apk)
+[![Android APK](https://img.shields.io/badge/Android-Aakh.apk-3DDC84?logo=android&logoColor=white)](https://aakh.vercel.app/downloads/Aakh.apk)
 [![Python 3.11](https://img.shields.io/badge/Python-3.11-3776AB?logo=python&logoColor=white)](https://www.python.org/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](https://github.com/varshney-lakshya/Aakh)
 
@@ -128,7 +128,7 @@ No database. No backend server. Zero paid infrastructure.
 
 ## Frontend & Android Features
 
-- **Android App & PWA:** Install directly to Android via [Aakh.apk](https://aakh.vercel.appdownloads/Aakh.apk) (`docs/downloads/Aakh.apk`) or add to home screen from mobile browsers via `site.webmanifest`.
+- **Android App & PWA:** Install directly to Android via [Aakh.apk](https://aakh.vercel.app/downloads/Aakh.apk) (`docs/downloads/Aakh.apk`) or add to home screen from mobile browsers via `site.webmanifest`.
 - **Word of the day:** Hero vocabulary card refreshed daily with phonetics, definition, and usage example.
 ![Word of the day](docs/screenshots/dashboard_word_of_the_day.png)
 - **Theme toggle:** Dark (default) and light themes persisted in `localStorage`.
@@ -229,13 +229,7 @@ python -m http.server 8000
 [Create your own dashboard here.](https://github.com/varshney-lakshya/Aakh)
 
 Developed & Maintained by **Lakshya Varshney**  
-[Portfolio](https://lakshyavarshney.vercel.app) | [ganitFlow](https://ganitflow.vercel.app/) | [GitHub](https://github.com/varshney-lakshya) | [LinkedIn](https://www.linkedin.com/in/varshney-lakshya/) | [Android APK](https://aakh.vercel.appdownloads/Aakh.apk)
-
----
-
-### Quick Share
-
-![Scan to open Aakh](QR.png)
+[Portfolio](https://lakshyavarshney.vercel.app) | [ganitFlow](https://ganitflow.vercel.app/) | [GitHub](https://github.com/varshney-lakshya) | [LinkedIn](https://www.linkedin.com/in/varshney-lakshya/) | [Android APK](https://aakh.vercel.app/downloads/Aakh.apk)
 
 ---
 
