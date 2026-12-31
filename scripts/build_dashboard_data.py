@@ -1,4 +1,4 @@
-"""
+﻿"""
 build_dashboard_data.py — merges all data into docs/data/data.json for the frontend.
 Maintains 7-day rolling history for weekly digest.
 """
@@ -128,7 +128,7 @@ def main():
         '<?xml version="1.0" encoding="UTF-8"?>\n'
         '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
         '  <url>\n'
-        '    <loc>https://varshney-lakshya.github.io/Aakh/</loc>\n'
+        '    <loc>https://aakh.vercel.app</loc>\n'
         f'    <lastmod>{today_iso}</lastmod>\n'
         '    <changefreq>daily</changefreq>\n'
         '    <priority>1.0</priority>\n'

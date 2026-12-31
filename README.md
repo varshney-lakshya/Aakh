@@ -1,12 +1,12 @@
-# Aakh: Automated Morning Briefing & Tech Feed Pipeline
+﻿# Aakh: Automated Morning Briefing & Tech Feed Pipeline
 
 [![Nightly Refresh](https://github.com/varshney-lakshya/Aakh/actions/workflows/nightly-refresh.yml/badge.svg)](https://github.com/varshney-lakshya/Aakh/actions/workflows/nightly-refresh.yml)
-[![Live Dashboard](https://img.shields.io/badge/Live_Dashboard-GitHub_Pages-2ea44f?logo=githubpages&logoColor=white)](https://varshney-lakshya.github.io/Aakh/)
-[![Android APK](https://img.shields.io/badge/Android-Aakh.apk-3DDC84?logo=android&logoColor=white)](https://varshney-lakshya.github.io/Aakh/downloads/Aakh.apk)
+[![Live Dashboard](https://img.shields.io/badge/Live_Dashboard-GitHub_Pages-2ea44f?logo=githubpages&logoColor=white)](https://aakh.vercel.app)
+[![Android APK](https://img.shields.io/badge/Android-Aakh.apk-3DDC84?logo=android&logoColor=white)](https://aakh.vercel.appdownloads/Aakh.apk)
 [![Python 3.11](https://img.shields.io/badge/Python-3.11-3776AB?logo=python&logoColor=white)](https://www.python.org/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](https://github.com/varshney-lakshya/Aakh)
 
-**v1.5.0** — [Live Dashboard](https://varshney-lakshya.github.io/Aakh/) • [Download Android APK](docs/downloads/Aakh.apk) • [Changelog](CHANGELOG.md) • [Developer Portfolio](https://lakshyavarshney.vercel.app) • [ganitFlow](https://ganitflow.vercel.app/)
+**v1.5.0** — [Live Dashboard](https://aakh.vercel.app) • [Download Android APK](docs/downloads/Aakh.apk) • [Changelog](CHANGELOG.md) • [Developer Portfolio](https://lakshyavarshney.vercel.app) • [ganitFlow](https://ganitflow.vercel.app/)
 
 A self-updating morning developer dashboard and installable PWA / Android WebAPK app. Pulls trending repositories, open hackathons, bug bounties, and Hacker News every night, ranks personalized picks, and synthesizes `-14 LUFS` morning audio briefings before you wake up.
 
@@ -128,7 +128,7 @@ No database. No backend server. Zero paid infrastructure.
 
 ## Frontend & Android Features
 
-- **Android App & PWA:** Install directly to Android via [Aakh.apk](https://varshney-lakshya.github.io/Aakh/downloads/Aakh.apk) (`docs/downloads/Aakh.apk`) or add to home screen from mobile browsers via `site.webmanifest`.
+- **Android App & PWA:** Install directly to Android via [Aakh.apk](https://aakh.vercel.appdownloads/Aakh.apk) (`docs/downloads/Aakh.apk`) or add to home screen from mobile browsers via `site.webmanifest`.
 - **Word of the day:** Hero vocabulary card refreshed daily with phonetics, definition, and usage example.
 ![Word of the day](docs/screenshots/dashboard_word_of_the_day.png)
 - **Theme toggle:** Dark (default) and light themes persisted in `localStorage`.
@@ -144,10 +144,10 @@ No database. No backend server. Zero paid infrastructure.
 
 Aakh is a Progressive Web App (PWA) backed by `docs/site.webmanifest`. You can install it as an app-like experience on mobile and desktop without needing native platform installers.
 
-- **Android (Chrome PWA — Recommended):** Open [varshney-lakshya.github.io/Aakh](https://varshney-lakshya.github.io/Aakh/) in Google Chrome, open the browser menu, and tap **Install app** (or **Add to Home screen**). Chrome generates and manages a signed WebAPK that auto-updates with the live dashboard.
+- **Android (Chrome PWA — Recommended):** Open [aakh.vercel.app](https://aakh.vercel.app) in Google Chrome, open the browser menu, and tap **Install app** (or **Add to Home screen**). Chrome generates and manages a signed WebAPK that auto-updates with the live dashboard.
 - **Android APK (Direct Sideload):** Download [Aakh.apk](docs/downloads/Aakh.apk) (`183 KB`, APK v2-signed Chrome WebAPK) and open it on your Android device to install (enable *Install unknown apps* for your browser or file manager if prompted). Requires Google Chrome on the device as the WebAPK host runtime.
-- **iOS / iPadOS (Safari):** Open [varshney-lakshya.github.io/Aakh](https://varshney-lakshya.github.io/Aakh/) in Safari, tap the **Share** button, and select **Add to Home Screen** (`icons/apple-touch-icon.png` + `standalone` display mode). Apple restricts third-party APK/app sideloading outside Safari PWAs or the App Store.
-- **Windows / macOS / Linux (Desktop Chrome or Edge):** Visit [varshney-lakshya.github.io/Aakh](https://varshney-lakshya.github.io/Aakh/) and click the **Install Aakh** icon in the address bar (or **Menu -> Cast, save, and share -> Install page as app...**). Chromium browsers register a local windowed app shim (`chrome_proxy.exe --app-id=...` on Windows) rather than building a standalone `.exe` or `.dmg` installer.
+- **iOS / iPadOS (Safari):** Open [aakh.vercel.app](https://aakh.vercel.app) in Safari, tap the **Share** button, and select **Add to Home Screen** (`icons/apple-touch-icon.png` + `standalone` display mode). Apple restricts third-party APK/app sideloading outside Safari PWAs or the App Store.
+- **Windows / macOS / Linux (Desktop Chrome or Edge):** Visit [aakh.vercel.app](https://aakh.vercel.app) and click the **Install Aakh** icon in the address bar (or **Menu -> Cast, save, and share -> Install page as app...**). Chromium browsers register a local windowed app shim (`chrome_proxy.exe --app-id=...` on Windows) rather than building a standalone `.exe` or `.dmg` installer.
 
 ---
 
@@ -229,7 +229,7 @@ python -m http.server 8000
 [Create your own dashboard here.](https://github.com/varshney-lakshya/Aakh)
 
 Developed & Maintained by **Lakshya Varshney**  
-[Portfolio](https://lakshyavarshney.vercel.app) | [ganitFlow](https://ganitflow.vercel.app/) | [GitHub](https://github.com/varshney-lakshya) | [LinkedIn](https://www.linkedin.com/in/varshney-lakshya/) | [Android APK](https://varshney-lakshya.github.io/Aakh/downloads/Aakh.apk)
+[Portfolio](https://lakshyavarshney.vercel.app) | [ganitFlow](https://ganitflow.vercel.app/) | [GitHub](https://github.com/varshney-lakshya) | [LinkedIn](https://www.linkedin.com/in/varshney-lakshya/) | [Android APK](https://aakh.vercel.appdownloads/Aakh.apk)
 
 ---
 
@@ -242,7 +242,7 @@ Developed & Maintained by **Lakshya Varshney**
 ## Quick Share (QR Code)
 
 - **Repository**: [https://github.com/varshney-lakshya/Aakh](https://github.com/varshney-lakshya/Aakh)
-- **Live / Reference**: [https://varshney-lakshya.github.io/Aakh/](https://varshney-lakshya.github.io/Aakh/)
+- **Live / Reference**: [https://aakh.vercel.app](https://aakh.vercel.app)
 - **Contact**: [contact.lakshyavarshney@gmail.com](mailto:contact.lakshyavarshney@gmail.com)
 
 <img src="docs/qr_repo.png" alt="QR Code for Aakh" width="160" />
