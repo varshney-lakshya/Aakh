@@ -229,7 +229,7 @@ python -m http.server 8000
 [Create your own dashboard here.](https://github.com/varshney-lakshya/Aakh)
 
 Developed & Maintained by **Lakshya Varshney**  
-[Portfolio](https://lakshyavarshney.vercel.app) | [ganitFlow](https://ganitflow.vercel.app/) | [GitHub](https://github.com/varshney-lakshya) | [LinkedIn](https://www.linkedin.com/in/-lakshya-varshney/) | [Android APK](https://aakh.vercel.app/downloads/Aakh.apk)
+[Portfolio](https://lakshyavarshney.vercel.app) | [ganitFlow](https://ganitflow.vercel.app/) | [GitHub](https://github.com/varshney-lakshya) | [LinkedIn](https://www.linkedin.com/in/varshney-lakshya/) | [Android APK](https://aakh.vercel.app/downloads/Aakh.apk)
 
 ---
 
