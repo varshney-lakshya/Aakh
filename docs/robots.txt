@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://varshney-lakshya.github.io/Aakh/sitemap.xml

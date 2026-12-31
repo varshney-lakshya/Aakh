@@ -1,0 +1,208 @@
+{
+  "fetched_at": "2026-12-30T06:49:46.420505+00:00",
+  "stories": [
+    {
+      "title": "Unauthorized exfiltration from a testing environment",
+      "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+      "summary": "<a href=\"https:&#x2F;&#x2F;www.theguardian.com&#x2F;technology&#x2F;2026&#x2F;dec&#x2F;29&#x2F;google-says-hackers-stole-code-linked-to-gemini-ai-models-over-christmas\" rel=\"nofollow\">https:&#x2F;&#x2F;www.theguardian.com&#x2F;technology&#x2F;2026&#x2F;dec&#x2F;29&#x2F;google-sa...</a><p><a href=\"ht",
+      "published": "2026-12-29T14:16:35Z",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Ask HN: Best short but information dense books?",
+      "url": "https://news.ycombinator.com/item?id=51109767",
+      "summary": "For example one I came across that I found really great is called The Machinery of Life<p>It basically explains how proteins are made and lots of different cellular machinery&#x2F;processes in about 150 pages with a bunch of visualizations<p>Any other books like this where it\u2019s information dense but",
+      "published": "2026-12-29T20:50:58Z",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Happy 17th Birthday to Krebsonsecurity.com",
+      "url": "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/",
+      "summary": "",
+      "published": "2026-12-29T23:33:38Z",
+      "source": "Hacker News"
+    },
+    {
+      "title": "ConfusedTCP: Linux remote kernel memory corruption on default configuration",
+      "url": "https://www.openwall.com/lists/oss-security/2026/12/29/9",
+      "summary": "",
+      "published": "2026-12-29T20:17:47Z",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Troomi: \u201cMilitary-grade security\u201d for kids, zero-grade security in practice",
+      "url": "https://pentester.ca/blog/troomi",
+      "summary": "",
+      "published": "2026-12-29T19:11:52Z",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Show HN: Windows 3.1 ported to WebAssembly, no emulator or VM",
+      "url": "https://john-leitch.github.io/win31.html",
+      "summary": "This is a port of Windows 3.1 to WebAssembly. No emulation or VM. Well, except for the WASM VM, but you get what I mean.<p>This is a fairly complete port, done with Opus 5.6. Apps, sound, printing, serial communications, and so on mostly work.<p>It&#x27;s still rough around the edges, so don&#x27;t ",
+      "published": "2026-12-29T15:16:26Z",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Show HN: Melbourne in 3D, with its real trams, trains and buses moving live",
+      "url": "https://melb.now/",
+      "summary": "",
+      "published": "2026-12-29T05:12:17Z",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Show HN: Trapman \u2013 Endless honeypot maze for AI attack agents like ARTEX",
+      "url": "https://github.com/colombo-77/trapman",
+      "summary": "So I looked at ARTEX and was shocked. I was thinking, what if I can build an infra world that unravels on the fly for attackers like ARTEX to keep them busy, slow them down and eat up all their tokens. So I built Trapman.<p>Trapman is a very straight forward honeytrap+tarpit+maze. It waits for an at",
+      "published": "2026-12-29T11:30:35Z",
+      "source": "Hacker News"
+    },
+    {
+      "title": "1700 rave tapes from 1988-1995 uploaded to Internet Archive",
+      "url": "https://www.reddit.com/r/jungle/comments/1ysho3i/1700_rave_tapes_from_19881995_uploaded_to",
+      "summary": "<a href=\"https:&#x2F;&#x2F;boingboing.net&#x2F;2026&#x2F;12&#x2F;27&#x2F;1700-rave-tapes-uploaded-to-the-internet-archive.html\" rel=\"nofollow\">https:&#x2F;&#x2F;boingboing.net&#x2F;2026&#x2F;12&#x2F;27&#x2F;1700-rave-tapes-uploaded-t...</a><p><a href=\"https:&#x2F;&#x2F;archive.org&#x2F;details&#x2F;",
+      "published": "2026-12-28T21:12:02Z",
+      "source": "Hacker News"
+    },
+    {
+      "title": "AI artist crash: Spotify biggest AI acts lost 68% of their listeners in 6 months",
+      "url": "https://soullessmusic.com/articles/biggest-ai-artists-december-2026",
+      "summary": "",
+      "published": "2026-12-30T02:47:06Z",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Trust in Claude Is Eroding",
+      "url": "https://daringfireball.net/linked/2026/12/29/trust-in-claude-is-eroding",
+      "summary": "",
+      "published": "2026-12-29T20:46:58Z",
+      "source": "Hacker News"
+    },
+    {
+      "title": "AI Dominates Hacker News: All Top Stories Are AI-Related, 6 About Anthropic",
+      "url": "https://news.ycombinator.com/item?id=51109643",
+      "summary": "Top 10 trending stories on Hacker News in 24 hours are about AI, and 6 out of 10 are Anthropic and Claude. Conversation is not about AI innovation, but about privacy, surveillanc and censorship.<p>* Time to DeClaude<p>* Unauthorized exfiltration from a testing environment \u2014 Google<p>* Check if Claud",
+      "published": "2026-12-29T20:40:52Z",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Ask HN: What is the end game of AI?",
+      "url": "https://news.ycombinator.com/item?id=51108165",
+      "summary": "It seems that as AI models get better, they can do more and more work without human intervention. Right now AI models are used as question-answering assistants as well as task-doers, but eventually the tasks which they do will envelop the whole scope of entire jobs.<p>Will eventually all work be don",
+      "published": "2026-12-29T18:59:30Z",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Cybersecurity's Holiday from Hell",
+      "url": "https://www.groundlevel-ai.com/p/ai-cyberattacks-cybersecurity-burnout",
+      "summary": "",
+      "published": "2026-12-29T18:40:17Z",
+      "source": "Hacker News"
+    },
+    {
+      "title": "TSMC is looking to raise prices by 5% to 10% next year",
+      "url": "https://www.neowin.net/news/tsmcs-reported-2027-price-hike-could-make-your-next-pc-or-phone-cost-more/",
+      "summary": "",
+      "published": "2026-12-29T16:49:53Z",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Anthropic ignores training opt-out if your account is flagged for safety review",
+      "url": "https://web.archive.org/web/20261215104839/https://www.anthropic.com/legal/privacy",
+      "summary": "",
+      "published": "2026-12-29T16:08:33Z",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Be careful, you cannot trust vibe coded projects even if they are open source",
+      "url": "https://unixdigest.com/articles/be-careful-you-cannot-trust-vibe-coded-projects-even-if-they-are-open-source.html",
+      "summary": "",
+      "published": "2026-12-29T15:20:13Z",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Ask HN: With cheap cracked LLMs \u2013 will jailbreaking \"freemium\" services bloom?",
+      "url": "https://news.ycombinator.com/item?id=51104172",
+      "summary": "with jailbroken OWM becoming easily available (e.g. <a href=\"https:&#x2F;&#x2F;openuncensored.com&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;openuncensored.com&#x2F;</a>) sound like an easy thing to decompile &amp; cricumvent ads on e.g. Spotify &#x2F; Youtube &#x2F; others.<p>One can easily save a few",
+      "published": "2026-12-29T14:28:09Z",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Claimed Lean Proofs of Langlands Reciprocity, Grand Riemann, etc.",
+      "url": "https://github.com/constantterm/gln/tree/main",
+      "summary": "",
+      "published": "2026-12-29T13:22:29Z",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Langlands reciprocity for GL_n over number fields and Grand Riemann Hypothesis",
+      "url": "https://github.com/constantterm/gln",
+      "summary": "<a href=\"https:&#x2F;&#x2F;www.scientificamerican.com&#x2F;article&#x2F;was-maths-grand-unified-theory-just-solved-by-ai&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;www.scientificamerican.com&#x2F;article&#x2F;was-maths-grand-u...</a>",
+      "published": "2026-12-29T11:58:22Z",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
+      "url": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
+      "summary": "",
+      "published": "2026-12-29T11:37:46Z",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Anthropic removes Claude feature that silently scanned your devices",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+      "summary": "<a href=\"https:&#x2F;&#x2F;www.axios.com&#x2F;2026&#x2F;12&#x2F;29&#x2F;anthropic-backlash-claude-secret-tracking-tool\" rel=\"nofollow\">https:&#x2F;&#x2F;www.axios.com&#x2F;2026&#x2F;12&#x2F;29&#x2F;anthropic-backlash-claude-s...</a>",
+      "published": "2026-12-29T11:12:53Z",
+      "source": "Hacker News"
+    },
+    {
+      "title": "UK jobs being 'devoured' by AI",
+      "url": "https://www.theguardian.com/technology/2026/dec/29/uk-jobs-being-devoured-by-ai-says-boss-of-recruitment-firm-reed",
+      "summary": "",
+      "published": "2026-12-29T10:41:16Z",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Ask HN: Did Anthropic succeed in their quest to become the most hated company?",
+      "url": "https://news.ycombinator.com/item?id=51100230",
+      "summary": "Did Anthropic succeed in their quest to become the most hated company in the tech community?<p>Microsoft, Oracle, Tesla, Google got their fair share of hate and protests.<p>But judging by the online outrage and backlash against Anthropic not just on HN but all over the Internet, it seems we have a n",
+      "published": "2026-12-29T07:17:37Z",
+      "source": "Hacker News"
+    },
+    {
+      "title": "AI is making everything sound the same",
+      "url": "https://thereader.mitpress.mit.edu/ai-is-making-everything-sound-the-same/",
+      "summary": "",
+      "published": "2026-12-29T05:47:47Z",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Every \"rogue AI\" incident was prompted to go rogue",
+      "url": "https://emeraldbook.org/news/dec-2526-2/",
+      "summary": "",
+      "published": "2026-12-29T04:13:21Z",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Show HN: Chorus Review \u2013 multimodal review to solve the code review bottleneck",
+      "url": "https://buildwithchorus.com/review",
+      "summary": "Hi HN -<p>I&#x27;m Ariel, founder at Chorus<p>I built Chorus Review because I was frustrated by the review experience on a team of engineers using AI tools. While we were able to build fast, large PRs became nearly impossible to review. We tried stacked PRs which helped some, but still lost a lot of",
+      "published": "2026-12-29T03:15:26Z",
+      "source": "Hacker News"
+    },
+    {
+      "title": "American companies must protect 'open-weight' AI from regulatory capture",
+      "url": "https://fortune.com/2026/12/26/open-weight-ai-regulatory-capture-trace-act-safe-ai-act/",
+      "summary": "",
+      "published": "2026-12-28T23:38:45Z",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Regulators blamed brain injuries related to Six Flags' roller coaster on riders",
+      "url": "https://lamaterial.com/p/x2-six-flags-investigation",
+      "summary": "",
+      "published": "2026-12-28T20:39:24Z",
+      "source": "Hacker News"
+    }
+  ]
+}

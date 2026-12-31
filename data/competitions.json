@@ -1,0 +1,137 @@
+{
+  "fetched_at": "2026-12-30T06:49:45.832100+00:00",
+  "mlh_season_year": 2027,
+  "season_quarter": "Q4 2026",
+  "competitions": [
+    {
+      "title": "NeuroQuest - Exploring the Science of the Mind",
+      "url": "https://neuro-quest.devpost.com/",
+      "deadline": "Dec 05 - 30, 2026",
+      "prize": "$0",
+      "source": "Devpost"
+    },
+    {
+      "title": "CrackleHacks",
+      "url": "https://cracklehacks.devpost.com/",
+      "deadline": "Dec 20 - 30, 2026",
+      "prize": "$335",
+      "source": "Devpost"
+    },
+    {
+      "title": "Dev Winter of Creativity",
+      "url": "https://devwoc.devpost.com/",
+      "deadline": "Dec 02 - 30, 2026",
+      "prize": "$0",
+      "source": "Devpost"
+    },
+    {
+      "title": "Zyrelyx Global AI Hackathon",
+      "url": "https://zyrelyx-global-ai-hackathon.devpost.com/",
+      "deadline": "Dec 01 - 31, 2026",
+      "prize": "$15,000",
+      "source": "Devpost"
+    },
+    {
+      "title": "Global Open source competition (Elite Coders Winter of Code)",
+      "url": "https://ecwoc.devpost.com/",
+      "deadline": "Nov 29 - Dec 31, 2026",
+      "prize": "$0",
+      "source": "Devpost"
+    },
+    {
+      "title": "CSAI RESEARCH | WINTER 26",
+      "url": "https://csai-research-winter-26.devpost.com/",
+      "deadline": "Dec 08 - 31, 2026",
+      "prize": "$1,000",
+      "source": "Devpost"
+    },
+    {
+      "title": "305 CodeFest Edition December 2026 \u2014 305Hackathons.vercel.app",
+      "url": "https://305codefestdec2026.devpost.com/",
+      "deadline": "Dec 01 - 31, 2026",
+      "prize": "$0",
+      "source": "Devpost"
+    },
+    {
+      "title": "InnovArt 2027: Art and Technology Hack Day",
+      "url": "https://innovart2027.devpost.com/",
+      "deadline": "Aug 23, 2026 - Jan 02, 2027",
+      "prize": "$0",
+      "source": "Devpost"
+    },
+    {
+      "title": "HackTheCure",
+      "url": "https://hackthecure.devpost.com/",
+      "deadline": "Dec 27, 2026 - Jan 03, 2027",
+      "prize": "$CAD 1,900",
+      "source": "Devpost"
+    },
+    {
+      "title": "UEC BuildFest",
+      "url": "https://uec-buildfest.devpost.com/",
+      "deadline": "Dec 27, 2026 - Jan 03, 2027",
+      "prize": "\u20b9 0",
+      "source": "Devpost"
+    },
+    {
+      "title": "Br\u00e9beufHx 10.0",
+      "url": "https://brebeufhackathon.com/",
+      "deadline": "Jan 09, 2027",
+      "source": "MLH"
+    },
+    {
+      "title": "Hack Canada 2027",
+      "url": "https://hackcanada.org",
+      "deadline": "Jan 10, 2027",
+      "source": "MLH"
+    },
+    {
+      "title": "SheHacks+ 11",
+      "url": "https://www.shehacks.ca/",
+      "deadline": "Jan 10, 2027",
+      "source": "MLH"
+    },
+    {
+      "title": "DeltaHacks",
+      "url": "https://www.deltahacks.com/",
+      "deadline": "Jan 10, 2027",
+      "source": "MLH"
+    },
+    {
+      "title": "DeFy'27",
+      "url": "https://defy.daocommunity.in",
+      "deadline": "Jan 10, 2027",
+      "source": "MLH"
+    },
+    {
+      "title": "SB Hacks XIII",
+      "url": "https://sbhacks.com/",
+      "deadline": "Jan 10, 2027",
+      "source": "MLH"
+    },
+    {
+      "title": "Techacks 5.0",
+      "url": "https://techacks.tech",
+      "deadline": "Jan 16, 2027",
+      "source": "MLH"
+    },
+    {
+      "title": "UofTHacks",
+      "url": "https://uofthacks.com/",
+      "deadline": "Jan 17, 2027",
+      "source": "MLH"
+    },
+    {
+      "title": "uOttaHack 9",
+      "url": "https://2027.uottahack.ca/",
+      "deadline": "Jan 17, 2027",
+      "source": "MLH"
+    },
+    {
+      "title": "Cruzhacks",
+      "url": "https://cruzhacks.com",
+      "deadline": "Jan 17, 2027",
+      "source": "MLH"
+    }
+  ]
+}

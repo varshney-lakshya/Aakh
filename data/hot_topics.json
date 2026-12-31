@@ -1,0 +1,69 @@
+{
+  "fetched_at": "2026-12-30T06:49:52.234326+00:00",
+  "hot_topics": [
+    {
+      "type": "repo",
+      "title": "EbookFoundation/free-programming-books",
+      "description": "Freely available programming books",
+      "url": "https://github.com/EbookFoundation/free-programming-books",
+      "big_question": "Which specific niche in this massive list has the highest signal-to-noise ratio for your current learning path?",
+      "head_fake": "The library is infinite, but your time is not. Pick one book, finish it, and build something with it."
+    },
+    {
+      "type": "repo",
+      "title": "practical-tutorials/project-based-learning",
+      "description": "Curated list of project-based tutorials",
+      "url": "https://github.com/practical-tutorials/project-based-learning",
+      "big_question": "How can you use a project-based approach to bridge the gap between theoretical CS concepts and real-world application?",
+      "head_fake": "Stop reading about building things. Start building things. This list is your blueprint."
+    },
+    {
+      "type": "hn",
+      "title": "ConfusedTCP: Linux remote kernel memory corruption on default configuration",
+      "description": "A critical security vulnerability in the Linux kernel affecting default configurations.",
+      "url": "https://www.openwall.com/lists/oss-security/2026/12/29/9",
+      "big_question": "How does a default configuration vulnerability like ConfusedTCP change the threat model for student-developed cloud applications?",
+      "head_fake": "If it's on by default, it's a target. Understanding kernel-level exploits is the ultimate flex for a CS student."
+    },
+    {
+      "type": "hn",
+      "title": "Show HN: Trapman \u2013 Endless honeypot maze for AI attack agents like ARTEX",
+      "description": "An infinite honeypot maze designed to trap and study AI attack agents.",
+      "url": "https://github.com/colombo-77/trapman",
+      "big_question": "What does the rise of AI-specific honeypots tell us about the future of adversarial machine learning in security?",
+      "head_fake": "The cat and mouse game just got a new mouse. It's an AI, and it's getting smarter."
+    },
+    {
+      "type": "competition",
+      "title": "Zyrelyx Global AI Hackathon",
+      "description": "A global hackathon focused on AI innovation and development.",
+      "url": "https://zyrelyx-global-ai-hackathon.devpost.com/",
+      "big_question": "Can you build a novel AI solution that solves a real-world problem within the hackathon's tight timeframe?",
+      "head_fake": "AI is the meta. If you're not building with it, you're already behind. This is your chance to prove it."
+    },
+    {
+      "type": "bugbounty",
+      "title": "Twilio",
+      "description": "Bug bounty program for Twilio's communication platform.",
+      "url": "https://hackerone.com/twilio",
+      "big_question": "How can you leverage your knowledge of API security to find vulnerabilities in a major communication platform?",
+      "head_fake": "Twilio is the backbone of modern communication. Breaking it is a rite of passage for security researchers."
+    },
+    {
+      "type": "floater",
+      "title": "The Art of Debugging",
+      "description": "A guide to effective debugging techniques for software developers.",
+      "url": "https://www.oreilly.com/library/view/the-art-of/9781491912589/",
+      "big_question": "What debugging techniques have you mastered, and which ones are still a mystery to you?",
+      "head_fake": "Debugging is 90% of the job. Mastering it is the difference between a junior and a senior developer."
+    },
+    {
+      "type": "floater",
+      "title": "The Pragmatic Programmer",
+      "description": "A classic book on software development best practices and career growth.",
+      "url": "https://www.pragmaticprogrammer.com/",
+      "big_question": "How can the principles of the Pragmatic Programmer be applied to your current projects and career goals?",
+      "head_fake": "This book is the bible of software development. If you haven't read it, you're missing out on a lot."
+    }
+  ]
+}

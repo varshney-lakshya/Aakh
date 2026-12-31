@@ -1,0 +1,80 @@
+github:
+  since_days: 7
+  languages:
+  - python
+  - javascript
+  - typescript
+  - rust
+  - go
+  - c
+  - cpp
+  - java
+  - shell
+  - kotlin
+  - swift
+  min_stars: 20
+  per_language: 10
+competitions:
+  sources:
+  - name: Devpost
+    url: https://devpost.com/hackathons?open_to=public&order_by=deadline
+  - name: Devfolio
+    url: https://api.devfolio.co/api/hackathons
+  - name: MLH
+    mlh_year: auto
+    rollover_month: 7
+  min_days_remaining: 3
+hackernews:
+  api_url: https://hn.algolia.com/api/v1/search?tags=front_page&hitsPerPage=100
+  firebase_url: https://hacker-news.firebaseio.com/v0/topstories.json
+  rss_url: https://hnrss.org/frontpage?count=100
+  limit: 100
+  keywords:
+  - python
+  - javascript
+  - rust
+  - open source
+  - AI
+  - ML
+  - research
+  - tool
+  - database
+  - compiler
+  - linux
+  - security
+  - LLM
+  - startup
+word_of_day:
+  api_url: https://api.dictionaryapi.dev/api/v2/entries/en
+audio:
+  gemini_model: gemini-2.5-flash-preview-tts
+  rpm_delay_seconds: 2.5
+  voices:
+  - name: Neerja (Indian English)
+    voice: en-IN-NeerjaNeural
+    gemini_voice: Kore
+    gemini_directive: "Speak warmly, crisply, and naturally like a polished morning tech-briefing host:"
+    file: morning_neerja.mp3
+  - name: Prabhat (Indian English)
+    voice: en-IN-PrabhatNeural
+    gemini_voice: Charon
+    gemini_directive: "Speak calmly, clearly, and authoritatively like an informative engineering podcast host:"
+    file: morning_prabhat.mp3
+  - name: Guy (US English)
+    voice: en-US-GuyNeural
+    gemini_voice: Puck
+    gemini_directive: "Speak energetically, cleanly, and conversationally like an upbeat US tech briefing host:"
+    file: morning_guy.mp3
+  - name: Ryan (British English)
+    voice: en-GB-RyanNeural
+    gemini_voice: Fenrir
+    gemini_directive: "Speak crisply, steadily, and confidently like a sharp British technical correspondent:"
+    file: morning_ryan.mp3
+groq:
+  model: llama-3.1-70b-versatile
+activity:
+  digest_path: activity_today.md
+  fallback_prompt: 'No activity digest found for today. Rank based on general student
+    interest in software development and CS research.
+
+    '
