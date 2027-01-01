@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-30T06:49:45.977814+00:00",
+  "fetched_at": "2027-01-01T01:37:02.685845+00:00",
   "bug_bounties": [
     {
       "title": "Omarchy",
@@ -94,12 +94,6 @@
     {
       "title": "Whoop Bug Bounty",
       "url": "https://hackerone.com/whoop_bug_bounty",
-      "bounty": "Bounty offered",
-      "source": "HackerOne"
-    },
-    {
-      "title": "HubSpot",
-      "url": "https://hackerone.com/hubspot",
       "bounty": "Bounty offered",
       "source": "HackerOne"
     },
@@ -2984,6 +2978,12 @@
       "source": "Intigriti"
     },
     {
+      "title": "Algemeen Dagblad",
+      "url": "https://www.intigriti.com/programs/dpgm/algemeendagblad/detail",
+      "bounty": "\u20ac2,200",
+      "source": "Intigriti"
+    },
+    {
       "title": "Altera",
       "url": "https://www.intigriti.com/programs/altera/altera/detail",
       "bounty": "$4,000",
@@ -3116,12 +3116,6 @@
       "source": "Intigriti"
     },
     {
-      "title": "DPG Media",
-      "url": "https://www.intigriti.com/programs/dpgm/dpgmedia/detail",
-      "bounty": "\u20ac500",
-      "source": "Intigriti"
-    },
-    {
       "title": "Dashlane Vulnerability Disclosure Program",
       "url": "https://www.intigriti.com/programs/dashlane/dashlanevulnerabilitydisclosureprogram/detail",
       "bounty": "Bounty offered",
@@ -3130,6 +3124,12 @@
     {
       "title": "De Morgen",
       "url": "https://www.intigriti.com/programs/dpgm/demorgen/detail",
+      "bounty": "\u20ac2,200",
+      "source": "Intigriti"
+    },
+    {
+      "title": "De Volkskrant",
+      "url": "https://www.intigriti.com/programs/dpgm/devolkskrant/detail",
       "bounty": "\u20ac2,200",
       "source": "Intigriti"
     },
@@ -3356,6 +3356,12 @@
       "source": "Intigriti"
     },
     {
+      "title": "Monzo Public Bug Bounty Program",
+      "url": "https://www.intigriti.com/programs/monzobank/monzopublicbugbountyprogram/detail",
+      "bounty": "GBP12,500",
+      "source": "Intigriti"
+    },
+    {
       "title": "NVIDIA Vulnerability Disclosure Program",
       "url": "https://www.intigriti.com/programs/nvidia/nvidiavdp/detail",
       "bounty": "Bounty offered",
@@ -3410,6 +3416,12 @@
       "source": "Intigriti"
     },
     {
+      "title": "Personio",
+      "url": "https://www.intigriti.com/programs/personio/personio/detail",
+      "bounty": "\u20ac5,000",
+      "source": "Intigriti"
+    },
+    {
       "title": "Port of Antwerp-Bruges",
       "url": "https://www.intigriti.com/programs/portofantwerp/portofantwerp/detail",
       "bounty": "\u20ac4,500",
@@ -3461,12 +3473,6 @@
       "title": "Revolut VDP",
       "url": "https://www.intigriti.com/programs/revolut/revolutvdp/detail",
       "bounty": "Bounty offered",
-      "source": "Intigriti"
-    },
-    {
-      "title": "Rivian Bug Bounty",
-      "url": "https://www.intigriti.com/programs/rivian/rivianbugbounty/detail",
-      "bounty": "$5,000",
       "source": "Intigriti"
     },
     {
