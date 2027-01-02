@@ -1,22 +1,8 @@
 {
-  "fetched_at": "2027-01-01T01:37:02.085543+00:00",
+  "fetched_at": "2027-01-02T01:28:05.709995+00:00",
   "mlh_season_year": 2027,
   "season_quarter": "Q1 2027",
   "competitions": [
-    {
-      "title": "305 CodeFest Edition December 2026 \u2014 305Hackathons.vercel.app",
-      "url": "https://305codefestdec2026.devpost.com/",
-      "deadline": "Dec 01 - 31, 2026",
-      "prize": "$0",
-      "source": "Devpost"
-    },
-    {
-      "title": "evensonarisnord",
-      "url": "https://evensonarisnord.devpost.com/",
-      "deadline": "Dec 31, 2026",
-      "prize": "$150",
-      "source": "Devpost"
-    },
     {
       "title": "InnovArt 2027: Art and Technology Hack Day",
       "url": "https://innovart2027.devpost.com/",
@@ -39,17 +25,17 @@
       "source": "Devpost"
     },
     {
-      "title": "CrackleHacks",
-      "url": "https://cracklehacks.devpost.com/",
-      "deadline": "Dec 20, 2026 - Jan 03, 2027",
-      "prize": "$335",
-      "source": "Devpost"
-    },
-    {
       "title": "BeyondTomorrow Summit",
       "url": "https://beyondtomorrow-summit.devpost.com/",
       "deadline": "Dec 29, 2026 - Jan 03, 2027",
       "prize": "$1,750",
+      "source": "Devpost"
+    },
+    {
+      "title": "CrackleHacks",
+      "url": "https://cracklehacks.devpost.com/",
+      "deadline": "Dec 20, 2026 - Jan 03, 2027",
+      "prize": "$335",
       "source": "Devpost"
     },
     {
@@ -70,6 +56,20 @@
       "title": "CodeTheCure Winter Hackathon: Advancing the Future of Oncology",
       "url": "https://codethecure-winter-hackathon.devpost.com/",
       "deadline": "Dec 19, 2026 - Jan 06, 2027",
+      "prize": "$0",
+      "source": "Devpost"
+    },
+    {
+      "title": "New years goal hackothon",
+      "url": "https://thanksgiving-code.devpost.com/",
+      "deadline": "Jan 01 - 07, 2027",
+      "prize": "$0",
+      "source": "Devpost"
+    },
+    {
+      "title": "AI in Finance: Investing & Financial Decisions",
+      "url": "https://ai-in-finance-investing.devpost.com/",
+      "deadline": "Dec 10, 2026 - Jan 10, 2027",
       "prize": "$0",
       "source": "Devpost"
     },
